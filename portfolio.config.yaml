@@ -19,9 +19,9 @@ showPoweredBy: false  # Set to true to show a small "Made with GitVitae" badge i
 # ── Identity ───────────────────────────────────────────── (required) ──
 name: "Pavel Piuta"              # Your name — shown in the header and used as a fallback in the avatar
 title: "Database Engineer"
-tagline: "Резюме"
+tagline: "portfolio"
 email: "pavellidskij2@gmail.com"
-phone: ""                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
+phone: "+375(44)484-91-29"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
 location: "Minsk, RB"
 avatarUrl: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Alex&mouth[]=wideSmile&radius=12"  # Demo avatar — replace with your own photo URL (see instructions below)
 # How to add a profile photo (free, no extra account needed):
@@ -49,7 +49,7 @@ avatarUrl: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Alex&mouth[]=wideSmi
 openToWork: true         # Shows "Open to Opportunities" banner when true
 
 # ── Theme ──────────────────────────────────────────────────────────────
-defaultTheme: "system"   # Options: light | dark | system
+defaultTheme: "dark"   # Options: light | dark | system
 colorPreset: "indigo"    # Options: indigo | emerald | rose | amber | ocean | slate | custom
 # primaryColor: "#6366f1" # Optional — pick any colour you like and paste its hex code here.
                            # Overrides colorPreset above. To find a hex code:
@@ -81,10 +81,10 @@ sections:
 
 # ── Social links ───────────────────────────── (leave blank to hide) ───
 social:
-  github:   "https://github.com/yourusername"
-  linkedin: "https://linkedin.com/in/yourusername"
-  twitter:  ""
-  website:  ""
+  github:   "https://github.com/Pavel9837"
+  #linkedin: ""
+  instagram: "pashook33"
+  telegram: "michae33"
 
 # ── About ──────────────────────────────────────────────────────────────
 # Use | for multi-line text. Indent each line by 2 spaces.
