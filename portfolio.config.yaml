@@ -17,8 +17,8 @@ siteUrl:  "https://Pavel9837.github.io"  # ← Your GitHub Pages URL (used for R
 showPoweredBy: false  # Set to true to show a small "Made with GitVitae" badge in your footer (helps others discover GitVitae)
 
 # ── Identity ───────────────────────────────────────────── (required) ──
-name: "Pavel Piuta"              # Your name — shown in the header and used as a fallback in the avatar
-title: "Database Engineer"
+name: "Пиута Павел Сергеевич"              # Your name — shown in the header and used as a fallback in the avatar
+title: "Администратор БД"
 tagline: "portfolio"
 email: "pavellidskij2@gmail.com"
 phone: "+375(44)484-91-29"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
@@ -89,11 +89,10 @@ social:
 # ── About ──────────────────────────────────────────────────────────────
 # Use | for multi-line text. Indent each line by 2 spaces.
 about: |
-  I'm a portfolio-resume engineer with 5+ years of experience building products
-  that people love. I specialize in React, Node.js, and distributed systems.
-  When I'm not coding, I'm hiking trails or experimenting with new coffee
-  brewing methods.
-
+  Специалист по администрированию с практическим опытом поддержки 
+  и сопровождения Oracle DB 11g/12c. Имею прочную базу в области виртуализации
+  и обеспечения информационной безопасности. Нацелен на развитие в роли
+  администратора баз данных.
 
 # ── Stats ──────────────────────────────────────────────────────────────
 # Customise each label and value freely — change "Projects Shipped" to
