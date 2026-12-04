@@ -17,8 +17,8 @@ siteUrl:  "https://Pavel9837.github.io"  # ← Your GitHub Pages URL (used for R
 showPoweredBy: false  # Set to true to show a small "Made with GitVitae" badge in your footer (helps others discover GitVitae)
 
 # ── Identity ───────────────────────────────────────────── (required) ──
-name: "Pavel Piuta"              # Your name — shown in the header and used as a fallback in the avatar
-title: "Database Engineer"
+name: "Пиута Павел Сергеевич"              # Your name — shown in the header and used as a fallback in the avatar
+title: "Администратор БД"
 tagline: "portfolio"
 email: "pavellidskij2@gmail.com"
 phone: "+375(44)484-91-29"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
