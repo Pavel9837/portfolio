@@ -89,10 +89,10 @@ social:
 # ── About ──────────────────────────────────────────────────────────────
 # Use | for multi-line text. Indent each line by 2 spaces.
 about: |
-  I'm a portfolio-resume engineer with 5+ years of experience building products
-  that people love. I specialize in React, Node.js, and distributed systems.
-  When I'm not coding, I'm hiking trails or experimenting with new coffee
-  brewing methods.
+  Специалист по администрированию с практическим опытом поддержки 
+  и сопровождения Oracle DB 11g/12c. Имею прочную базу в области виртуализации
+  и обеспечения информационной безопасности. Нацелен на развитие в роли
+  администратора баз данных.
 
 
 # ── Stats ──────────────────────────────────────────────────────────────
